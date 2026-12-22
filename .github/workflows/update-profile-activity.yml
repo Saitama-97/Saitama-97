@@ -1,0 +1,47 @@
+name: Update Profile Activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-activity
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect recent activity
+        env:
+          GH_TOKEN: ${{ secrets.GH_PRIVATE_READ_TOKEN }}
+          GH_USERNAME: Saitama-97
+          LOOKBACK_DAYS: "30"
+          MAX_REPOSITORIES: "30"
+          COMMITS_PER_REPOSITORY: "5"
+        run: python scripts/update_activity.py
+
+      - name: Commit updated activity
+        run: |
+          if git diff --quiet; then
+            echo "No activity changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/recent-activity.json
+          git commit -m "chore: update recent coding activity"
+          git push
