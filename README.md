@@ -1,43 +1,68 @@
-# 👋 Hello World!
-
 <div align="center">
 
-### Algorithm Engineer | Java Developer
+# 👋 Hello, I'm Saitama
 
-**Computer Vision · IoT · C++ · Backend Development**
+### Algorithm Engineer · Software Developer
 
-<br/>
+**Computer Vision · C++ · Java · Python · IoT**
 
-<a href="https://github.com/Saitama-97">
-  <img src="https://github-readme-stats.vercel.app/api?username=Saitama-97&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/Saitama-97">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saitama-97&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages" />
-</a>
+[![GitHub followers](https://img.shields.io/github/followers/Saitama-97?style=for-the-badge&logo=github&label=Followers)](https://github.com/Saitama-97?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=Saitama-97&style=for-the-badge&color=blueviolet)](https://github.com/Saitama-97)
 
 </div>
 
 ---
 
-### 🛠️ Tech Stack
+## 🚀 What I'm Working On
+
+- **Computer Vision** — object detection, image processing and real-time video analytics.
+- **Algorithm Development** — C++ / OpenCV, model inference and performance optimization.
+- **Backend & IoT** — Java services, device communication and industrial data platforms.
+
+## 📡 Recent Coding Activity
+
+> Automatically updated daily from GitHub commit file changes across repositories accessible to my account.
+> Private repository names and source details are never published; only aggregated statistics are shown.
+
+<!-- RECENT_ACTIVITY:START -->
+_Activity data will appear here after the first successful workflow run._
+<!-- RECENT_ACTIVITY:END -->
+
+## 🧰 Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<br/>
+**Computer Vision & Engineering**
 
-**Interests**
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Computer_Vision-333333?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/IoT-0078D4?style=for-the-badge&logo=internetofthings&logoColor=white" />
+**Backend & IoT**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Netty](https://img.shields.io/badge/Netty-2C3E50?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+</div>
+
+## 📊 GitHub Overview
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Saitama-97&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saitama-97&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Saitama-97&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
