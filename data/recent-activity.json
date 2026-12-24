@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-23T08:54+00:00",
+  "generated_at": "2026-12-24T08:59+00:00",
   "window_days": 30,
   "repositories_scanned": 30,
   "active_repositories": 4,
-  "commits_analyzed": 12,
-  "changed_source_files": 211,
+  "commits_analyzed": 11,
+  "changed_source_files": 196,
   "api_errors": 0,
   "languages": [
     {
       "name": "Python",
       "changed_lines": 114307,
-      "share_percent": 98.3
+      "share_percent": 98.6
     },
     {
       "name": "C++",
-      "changed_lines": 1686,
-      "share_percent": 1.4
+      "changed_lines": 1297,
+      "share_percent": 1.1
     },
     {
       "name": "Shell",
