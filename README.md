@@ -31,17 +31,17 @@
 |:--|--:|
 | Active repositories | **3** |
 | Commits analyzed | **13** |
-| Changed source files | **200** |
+| Changed source files | **184** |
 
 #### Languages in recent commits
 
 | Language | Recent changes | Share |
 |:--|:--|--:|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | `▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰` | **97.9%** |
-| ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | **1.9%** |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | `▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰` | **99.0%** |
+| ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | **0.7%** |
 | **Shell** | `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` | **0.3%** |
 
-<sub>Updated: 2026-12-31 09:35 UTC · Scanned 30 accessible repositories. Statistics are based on changed lines in recent commits, not editor keystrokes. Private repository names and file paths are not published.</sub>
+<sub>Updated: 2027-01-01 09:55 UTC · Scanned 30 accessible repositories. Statistics are based on changed lines in recent commits, not editor keystrokes. Private repository names and file paths are not published.</sub>
 <!-- RECENT_ACTIVITY:END -->
 
 ## 🧰 Tech Stack
